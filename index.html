@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Task Tracker</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+      ul {
+        list-style: none;
+        padding: 0;
+      }
+      li {
+        margin: 8px 0;
+      }
+      .completed {
+        text-decoration: line-through;
+        color: gray;
+      }
+      button {
+        margin-left: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Task Tracker</h2>
+
+    <input type="text" id="newTaskInput" placeholder="New task" />
+    <button id="addTaskBtn">Add Task</button>
+
+    <ul id="taskList"></ul>
+
+    <!-- Liên kết đến file JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
